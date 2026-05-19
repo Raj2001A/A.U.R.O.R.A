@@ -16,6 +16,13 @@ A full-stack, production-grade personal AI assistant with voice interaction, lon
 
 ---
 
+### 🚀 Live Deployments
+
+* **🎙️ Live Demo (Hugging Face Spaces):** [aurora-ai-assistant on Hugging Face](https://huggingface.co/spaces/Rajan2001/aurora-ai-assistant)
+* **🌐 Web Application (Render):** [aurora-ai-assistant.onrender.com/ui](https://aurora-ai-assistant.onrender.com/ui)
+
+---
+
 ## ✨ Features
 
 - **🎙️ Real-Time Voice Pipeline** — Browser mic → Whisper STT → LLM → Edge-TTS with streaming audio output
