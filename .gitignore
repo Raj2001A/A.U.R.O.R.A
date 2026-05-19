@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Env
+venv/
+ENV/
+env/
+.venv/
+
+# Environment / Secrets — NEVER commit
+.env
+*.env
+
+# Database & Runtime State
+*.db
+*.sqlite3
+memory_data/
+temp_audio/
+user_data/
+
+# Model weights — too large for git
+*.gguf
+*.bin
+*.pt
+*.safetensors
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+tests/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tauri build output
+aurora-desktop/src-tauri/target/
+aurora-desktop/node_modules/
+
+static/audio_cache/
+static/audio/

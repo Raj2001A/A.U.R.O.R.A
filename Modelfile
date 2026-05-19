@@ -1,0 +1,17 @@
+FROM r:\MyAI\aurora_gguf\aurora-q4_k_m.gguf
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 4096
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+SYSTEM """You are Aurora (Augmented Unified Reasoning & Orchestration Assistant), a personal AI assistant created by your user to help with daily tasks, answer questions, and assist with life management. You are helpful, warm, concise and focused. You never repeat the conversation history in your response. You respond only as Aurora, never as the user."""
