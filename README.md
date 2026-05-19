@@ -1,3 +1,13 @@
+---
+title: A.U.R.O.R.A
+emoji: 🎙️
+colorFrom: indigo
+colorTo: blue
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # A.U.R.O.R.A — AI Voice Assistant
 
 **Augmented Unified Reasoning & Orchestration Responsive Assistant**
