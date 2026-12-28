@@ -30,7 +30,7 @@ class CloudLLMClient(BaseLLMClient):
             
         # Determine base URL based on which key is available
         self.base_url = "https://api.groq.com/openai/v1" if os.getenv("GROQ_API_KEY") else "https://api.openai.com/v1"
-        self._model = "llama-3.3-70b-versatile" if os.getenv("GROQ_API_KEY") else "gpt-4o-mini"
+        self._model = "openai/gpt-oss-120b" if os.getenv("GROQ_API_KEY") else "gpt-4o-mini"
         
         # Override if user explicitly set a model in config
         from core.runtime_config import runtime_config
